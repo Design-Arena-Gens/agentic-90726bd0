@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0B1020;
+  --card: #0F172A;
+  --text: #E2E8F0;
+  --muted: #94A3B8;
+  --brand: #6E56CF;
+  --accent: #0EA5E9;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: linear-gradient(180deg, rgba(11,16,32,1) 0%, rgba(12,20,44,1) 100%);
+  color: var(--text);
+}
+
+.container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.section {
+  @apply py-16 sm:py-24;
+}
+
+.card {
+  @apply bg-slate-900/60 border border-white/10 rounded-2xl backdrop-blur-sm shadow-xl; 
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-nexia-primary px-5 py-3 text-white font-medium shadow hover:opacity-95 transition; 
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-xl bg-nexia-secondary px-5 py-3 text-white font-medium shadow hover:opacity-95 transition; 
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, var(--brand), var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
